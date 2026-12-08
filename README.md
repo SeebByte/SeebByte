@@ -24,8 +24,6 @@
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/SeebByte?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SeebByte&amp;theme=github-dark&amp;hide_border=true&amp;area=true" width="100%" alt="SeebByte GitHub contribution activity"></a>
-</p>
+[View my GitHub contribution graph →](https://github.com/SeebByte#js-contribution-activity-description)
 
 <p align="center"><a href="https://github.com/SeebByte">GitHub @SeebByte</a></p>
