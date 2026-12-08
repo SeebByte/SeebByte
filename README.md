@@ -1,27 +1,28 @@
-<h1 align="center">Shad Seeb</h1>
-
-<p align="center"><strong>Python · Django · Retrieval-Augmented Generation</strong></p>
-
-<p align="center">
-  I build projects around backend systems, route optimization, and document retrieval.
-</p>
-
-<p align="center">
-  <a href="https://github.com/SeebByte?tab=repositories">Browse my repositories</a>
-</p>
+<div align="center">
+  <img src="https://img.shields.io/badge/SEEB-BYTE-5835B0?style=for-the-badge&amp;labelColor=171128" alt="SeebByte">
+  <h1>Shad Seeb</h1>
+  <p><strong>Python projects for routing, SaaS, and document retrieval.</strong></p>
+  <p>
+    <a href="https://github.com/SeebByte?tab=repositories"><img src="https://img.shields.io/badge/Explore%20the%20code-5835B0?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories"></a>
+  </p>
+</div>
 
 ---
 
-## Featured projects
+## Three projects, three questions
 
-### 🧭 [Fuel Route Optimizer](https://github.com/SeebByte/fuel-route-optimizer)
+### 🧭 How does fuel change the best route?
 
-A Python project focused on optimizing routes with fuel in mind.
+**Fuel Route Optimizer** explores route planning when fuel is part of the decision. [Explore the Python project →](https://github.com/SeebByte/fuel-route-optimizer)
 
-### 🏗️ [Multi-Tenant Django SaaS](https://github.com/SeebByte/django-saas-multi-tenant)
+### 🏗️ How can one app serve many tenants?
 
-A Django project exploring how to serve multiple tenants from a shared application.
+**Multi-Tenant Django SaaS** explores how to structure a shared Django application around multiple tenants. [Explore the Django project →](https://github.com/SeebByte/django-saas-multi-tenant)
 
-### 🔎 [RAG Pipeline](https://github.com/SeebByte/Rag-pipeline)
+### 🔎 What should a model read before it answers?
 
-A retrieval-augmented generation project that explores how retrieved information can support generated answers.
+**RAG Pipeline** explores how retrieved information can inform a generated answer. [Explore the retrieval project →](https://github.com/SeebByte/Rag-pipeline)
+
+---
+
+<p align="center"><code>Python</code> · <code>Django</code> · <code>Optimization</code> · <code>Retrieval-Augmented Generation</code></p>
