@@ -13,6 +13,18 @@
 ![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=58a6ff)
 ![Django](https://img.shields.io/badge/Django-161b22?style=for-the-badge&logo=django&logoColor=3fb950)
 ![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=f78166)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=58a6ff)
+![React](https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61dafb)
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=3fb950)
+
+| Area | Skills |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, Redux Toolkit, HTML5, CSS3, Tailwind CSS, Material UI, Bootstrap |
+| Backend | Node.js, Express, NestJS, Python, FastAPI, Django, Flask, REST APIs, microservices |
+| Data | MongoDB, PostgreSQL, MySQL, Redis |
+| Cloud & DevOps | AWS (EC2, S3, Lambda, RDS, CloudFront), Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, CI/CD |
+| AI & retrieval | OpenAI API, LangChain, RAG, Pinecone, FAISS, Hugging Face, NLP, prompt engineering, LLM integration, AI agents |
+| Testing & tools | Jest, Cypress, Playwright, Git, Postman, Swagger |
 
 ## Projects
 
